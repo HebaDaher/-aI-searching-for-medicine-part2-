@@ -21,7 +21,7 @@ match_count([Symptom|Rest], Medicine, Count) :-
     match_count(Rest, Medicine, RestCount),
     Count is RestCount + 1.
 match_count([Symptom|Rest], Medicine, Count) :-
-    \\+ treats_symptom(Medicine, Symptom),
+    \+ treats_symptom(Medicine, Symptom),
     match_count(Rest, Medicine, Count).
 
 recommend_medicines(Symptoms, Medicine, Score) :-
